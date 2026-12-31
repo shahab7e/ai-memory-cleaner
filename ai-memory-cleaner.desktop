@@ -1,0 +1,24 @@
+[Desktop Entry]
+Type=Application
+Name=AI Memory Cleaner
+GenericName=VRAM, RAM & System Junk Cleaner
+Comment=CleanMyMac-inspired real-time VRAM/RAM monitor, AI model dumper (ComfyUI, Ollama), and cache/temp cleaner
+Exec=%HOME%/.local/bin/ai-memory-cleaner
+Icon=ai-memory-cleaner
+Terminal=false
+Categories=System;Utility;Monitor;
+Keywords=vram;ram;memory;comfyui;ollama;clean;cache;temp;gpu;monitor;
+StartupWMClass=ai-memory-cleaner
+Actions=mini;tray;dump;
+
+[Desktop Action mini]
+Name=Open Mini Monitor HUD
+Exec=%HOME%/.local/bin/ai-memory-cleaner --mini
+
+[Desktop Action tray]
+Name=Start Panel Monitor Only
+Exec=%HOME%/.local/bin/ai-memory-cleaner --tray
+
+[Desktop Action dump]
+Name=Dump AI Models Now
+Exec=%HOME%/.local/bin/ai-memory-cleaner --dump
